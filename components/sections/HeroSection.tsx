@@ -128,12 +128,10 @@ export const HeroSection = () => {
 
         <div className="mt-1 xs:mt-3 sm:mt-6 shrink-0">
           <div className="h-px w-16 xs:w-20 bg-[#9C7A3F]" />
-          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">
-            Happy 22nd Birthday, My Gudda! 🧸
+          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">Happy 22nd Birthday, My Gudda! 🧸
 
 Happy Birthday to the most beautiful girl in my world. You are my happiness, my favourite person, and my sweetest blessing. I wish I could make every second of your life as beautiful as your smile. I'll always be there to love you, support you, irritate you and make you smile. You deserve the entire universe and more. I love you endlessly, my baby girl. ❤️
-Happy Birthday My Gudda!
-          </p>
+Happy Birthday My Gudda!</p>
         </div>
       </div>
 
